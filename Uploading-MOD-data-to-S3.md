@@ -37,13 +37,19 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 <mod>_<schema-version>_<mod-version>.tar.gz
 
-"mod" is the name of the mod
+"mod" is the name of the mod according to GO's naming convention. (e.g. WormBase = “WB”, FlayBase = “FB” etc..)
 "schema-version" is the version of the schema as is in the github agr_schema repo.
-"mod-version" would increment from one. this is incase there are errors in their upload. Will let us know that it is a new upload. 
+"mod-version" would increment from one. this is in case there are errors in their upload. Will let us know that it is a new upload. (e.g. 1,2,3 etc..)
 
 e.g. wormbase_0.3.0_1.tar.gz
 
 *This file will contain all the json file for each part of the schema
+
+### Naming of files in tarball
+
+<mod>_<schema-version>_<mod-verion>_<schema-file-name-with-extension>
+
+e.g. WB_0.3.0_1_basicGeneInformation.json
 
 ## Upload to S3
 
