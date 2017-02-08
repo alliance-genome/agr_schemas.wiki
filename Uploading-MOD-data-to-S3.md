@@ -47,9 +47,11 @@ e.g. wormbase_0.3.0_1.tar.gz
 
 ### Naming of files in tarball
 
-<mod>_<schema-version>_<mod-verion>_<schema-file-name-with-extension>
+<mod>_<release-version>_<schema-file-name-with-extension>
 
-e.g. WB_0.3.0_1_basicGeneInformation.json
+*Release version is the version of the project that the file is meant for (eg. 3.0)
+
+e.g. WB_0.3_1_basicGeneInformation.json
 
 ## Upload to S3
 
