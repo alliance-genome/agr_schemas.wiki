@@ -35,9 +35,9 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 ### Naming of tarball file
 
-<mod>_<schema-version>_<mod-version>.tar.gz
+\<mod\>_\<schema-version\>_\<mod-version\>.tar.gz
 
-"mod" is the name of the mod according to GO's naming convention. (e.g. WormBase = “WB”, FlayBase = “FB” etc..)
+"mod" is the name of the mod according to GO's naming convention. (e.g. WormBase = “WB”, FlyBase = “FB” etc..)
 "schema-version" is the version of the schema as is in the github agr_schema repo.
 "mod-version" would increment from one. this is in case there are errors in their upload. Will let us know that it is a new upload. (e.g. 1,2,3 etc..)
 
