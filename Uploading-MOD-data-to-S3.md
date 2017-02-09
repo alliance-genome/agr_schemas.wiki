@@ -19,11 +19,7 @@ When you say "git status" it should say that you are on the tag you checked out.
 
 You will now be on the exact version of the schema that you will be conforming to with your MODs data
 
-## JSON Data
-
-Put all of your JSON data files into a folder. That contains only the desired files. 
-
-## Data validation
+## JSON validation
 
 See main README.md file for command to validate your data with regards to the schema. 
 
@@ -80,4 +76,4 @@ You will need to have your AWS credentials sources so that the the AWS cli can a
 
 ## Other files
 
-If you would like to pass files to the AGR group, outside of the specified tarball, feel free to use the "testing" sub folder.
+If you would like to pass other files to the AGR developers (e.g. non-production sample data for development), please use the "testing" sub-folder. There are no restrictions or conventions on the files in that folder, but you might want to drop the developers a line giving them details. 
