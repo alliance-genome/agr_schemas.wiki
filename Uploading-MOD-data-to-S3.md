@@ -37,7 +37,7 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 \<mod-name\>_\<AGR-version\>_\<upload-version\>.tar.gz
 
-"mod-name" is the name of the mod according to GO's naming convention. (e.g. WormBase = “WB”, FlyBase = “FB” etc..)
+"mod-name" is the name of the mod according to GO's naming convention (i.e. one of WB, FB, MGI, RGD, SGD and ZFIN). 
 
 "ARG-version" is the version of AGR that the upload is for (e.g. 0.3)
 
