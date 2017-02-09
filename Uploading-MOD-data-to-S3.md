@@ -35,23 +35,31 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 ### Naming of tarball file
 
-\<mod\>_\<schema-version\>_\<mod-version\>.tar.gz
+\<mod-name\>_\<AGR-version\>_\<upload-version\>.tar.gz
 
-"mod" is the name of the mod according to GO's naming convention. (e.g. WormBase = “WB”, FlyBase = “FB” etc..)
-"schema-version" is the version of the schema as is in the github agr_schema repo.
-"mod-version" would increment from one. this is in case there are errors in their upload. Will let us know that it is a new upload. (e.g. 1,2,3 etc..)
+"mod-name" is the name of the mod according to GO's naming convention. (e.g. WormBase = “WB”, FlyBase = “FB” etc..)
 
-e.g. wormbase_0.3.0_1.tar.gz
+"ARG-version" is the version of AGR that the upload is for (e.g. 0.3)
 
-*This file will contain all the json file for each part of the schema
+"upload-version" is version number of the upload, starting from 1. If other uploads are required for the same AGR release (e.g. to correct a bug), the upload-version should be incremented. This will allow the development team to detect when a new upload has been deposited. 
+
+Example:
+
+WB_0.3_1.tar.gz
 
 ### Naming of files in tarball
 
-<mod>_<release-version>_<schema-file-name-with-extension>
+\<mod-name\>_\<AGR-version\>_\<data-type.extension\>
 
-*Release version is the version of the project that the file is meant for (eg. 3.0)
+"data-type.extension" is one of the following:
 
-e.g. WB_0.3_1_basicGeneInformation.json
+basicgeneinformation.json - JSON file for Basic Gene Information
+disease.daf.txt - Disease Annotation Format file for human disease associations
+
+Examples:
+
+WB_0.3_basicGeneInformation.json
+WB_0.3_disease.daf.txt
 
 ## Upload to S3
 
