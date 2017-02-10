@@ -57,8 +57,11 @@ disease.daf - Disease Annotation Format file for human disease associations
 Examples:
 
 WB_0.3_basicGeneInformation.json
+
 RGD_0.3_basicGeneInformation.9606.json
+
 RGD_0.3_basicGeneInformation.10116.json
+
 WB_0.3_disease.daf.txt
 
 
