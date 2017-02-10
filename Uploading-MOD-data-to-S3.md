@@ -85,3 +85,12 @@ You will need to have your AWS credentials sources so that the the AWS cli can a
 ## Other files
 
 If you would like to pass other files to the AGR developers (e.g. non-production sample data for development), please use the "testing" sub-folder. There are no restrictions or conventions on the files in that folder, but you might want to drop the developers a line giving them details. 
+
+#Downloading data
+
+You can either use the AWS CLI or use curl
+
+e.g. command
+```bash
+curl -O https://s3.amazonaws.com/mod-datadumps/WB_0.3.0_1.tar.gz
+```
