@@ -45,17 +45,22 @@ WB_0.3_1.tar.gz
 
 ### Naming of files in tarball
 
-\<mod-name\>_\<AGR-version\>_\<data-type.extension\>
+\<mod-name\>\_\<AGR-version\>\_\<data-type\>.\<suffix\>
 
-"data-type.extension" is one of the following:
+"data-type" is one of the following:
 
-basicgeneinformation.json - JSON file for Basic Gene Information
-disease.daf.txt - Disease Annotation Format file for human disease associations
+basicgeneinformation - JSON file for Basic Gene Information
+disease.daf - Disease Annotation Format file for human disease associations
+
+"suffix" is user-defined. It will often simply be the file type (e.g. "json"), but can also be used to disambiguate between multiple files of the same data type from the same provider (e.g. by taxon id). 
 
 Examples:
 
 WB_0.3_basicGeneInformation.json
+RGD_0.3_basicGeneInformation.9606.json
+RGD_0.3_basicGeneInformation.10116.json
 WB_0.3_disease.daf.txt
+
 
 ## Upload to S3
 
