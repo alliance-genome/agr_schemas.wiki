@@ -31,7 +31,7 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 ### Naming of tarball file
 
-\<mod-name\>_\<AGR-version\>_\<upload-version\>.tar.gz
+\<mod-name\>\_\<AGR-version\>\_\<upload-version\>.tar.gz
 
 "mod-name" is the name of the mod according to GO's naming convention (i.e. one of WB, FB, MGI, RGD, SGD and ZFIN). 
 
