@@ -78,7 +78,7 @@ WB_0.3_disease.daf.txt
 ```bash
 aws s3 cp archive-file.tar.gz s3://mod-datadumps/
 ```
-You will need to have your AWS credentials sources so that the the AWS cli can authenticat your user [AWS Doc](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)
+You will need to have your AWS credentials sources so that the the AWS cli can authenticate your user [AWS Doc](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)
 
 *If you need a AWS user for your MOD to upload feel free to contact (Adam Wright or people from the AWS WG)
 
