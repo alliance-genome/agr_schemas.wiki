@@ -82,6 +82,12 @@ You will need to have your AWS credentials sources so that the the AWS cli can a
 
 *If you need a AWS user for your MOD to upload feel free to contact (Adam Wright or people from the AWS WG)
 
+#### If getting CreatMultipartUpload error permission issue
+
+Add the following line to ~/.aws/credentials file:
+
+s3 = multipart_threshold = 64GB
+
 ## Other files
 
 If you would like to pass other files to the AGR developers (e.g. non-production sample data for development), please use the "testing" sub-folder. There are no restrictions or conventions on the files in that folder, but you might want to drop the developers a line giving them details. 
