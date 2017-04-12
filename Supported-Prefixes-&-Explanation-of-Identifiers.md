@@ -17,4 +17,4 @@
 
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |Notes   |
 |---|---|---|---|---|---|
-|GO   |GO:   |GO:0003674   |GO:0003674   |GO:0003674   |Local and Display IDs are the same.|
+|GO   |GO:   |GO:0003674   |GO:0003674   |GO:0003674   |Local, Global, and Display IDs are the same.|
