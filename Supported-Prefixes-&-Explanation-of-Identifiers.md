@@ -5,7 +5,7 @@
 ## MODs
 
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |URL| Notes   |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |MGI   |MGI:   |MGI:87982   |MGI:87982   |MGI:MGI:87982   |   ||
 |RGD   |RGD:   |1311419   |1311419   |RGD:1311419   |   ||
 |ZFIN  |ZFIN:  |ZDB-GENE-990415-279|ZDB-GENE-990415-279|ZFIN:ZDB-GENE-990415-279| ||
@@ -16,5 +16,5 @@
 ## External Sources
 
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |URL|Notes   |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 |GO   |GO:   |GO:0003674   |GO:0003674   |GO:0003674   ||Conserved formatting.|
