@@ -17,4 +17,4 @@
 
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |Notes   |
 |---|---|---|---|---|---|
-|GO   |GO:   |GO:0003674   |GO:0003674   |GO:0003674   |Identical formatting of IDs|
+|GO   |GO:   |GO:0003674   |GO:0003674   |GO:0003674   |Conserved formatting.|
