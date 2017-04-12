@@ -1,5 +1,5 @@
-## Current List of Supported Prefixes
-# MODs
+# Current List of Supported Prefixes
+## MODs
 
 |Source   |Prefix   |Display ID |Local ID Example   |Global ID Example   |Notes   |
 |---|---|---|---|---|--|
@@ -8,4 +8,4 @@
 |ZFIN  |ZFIN:  |ZDB-GENE-990415-279|ZDB-GENE-990415-279|ZFIN:ZDB-GENE-990415-279| |
 |FlyBase   |FB:   |FBgn0000490   |FBgn0000490   |FB:FBgn0000490   |   |
 
-# External Sources
+## External Sources
