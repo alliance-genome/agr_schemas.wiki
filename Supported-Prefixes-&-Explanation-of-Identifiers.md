@@ -1,7 +1,7 @@
 ## Current List of Supported Prefixes
 
-|Source   |Prefix   |   |   |   |
+|Source   |Prefix   |Local ID Example   |Global ID Example   |Notes   |
 |---|---|---|---|---|
-|   |   |   |   |   |
+|MGI   |MGI:   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
