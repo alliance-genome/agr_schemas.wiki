@@ -1,6 +1,6 @@
 ## Current List of Supported Prefixes
 
-|Source   |Prefix   |Local ID Example   |Global ID Example   |Notes   |
+|Source   |Prefix   |Preferred Display ID |Local ID Example   |Global ID Example   |Notes   |
 |---|---|---|---|---|
 |MGI   |MGI:   |   |   |   |
 |   |   |   |   |   |
