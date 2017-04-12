@@ -1,4 +1,7 @@
 # Current List of Supported Prefixes
+
+**Important:** When submitting identifiers to AGR, **always use** the Global ID.
+
 ## MODs
 
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |Notes   |
