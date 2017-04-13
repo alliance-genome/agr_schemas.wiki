@@ -22,3 +22,4 @@
 |ZFA  |ZFA:   |ZFA:0000021   |ZFA:0000021   |ZFA:0000021   ||Conserved formatting.|
 |CHEBI |CHEBI:   |CHEBI:0000021   |CHEBI:0000021   |CHEBI:0000021   ||Conserved formatting.|
 |NCBITaxon |NCBITaxon:   |NCBITaxon:7955  |NCBITaxon:7955  |NCBITaxon:7955  ||Conserved formatting.|
+|PubMed |PMID:   |PMID:12345  |PMID:12345  |PMID:12345  ||Conserved formatting.|
