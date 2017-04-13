@@ -6,7 +6,7 @@
 
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |URL| Notes   |
 |---|---|---|---|---|---|---|
-|MGI   |MGI:   |MGI:87982   |MGI:87982   |MGI:MGI:87982   |   ||
+|MGI   |MGI:   |MGI:87982   |MGI:87982   |MGI:87982   |   ||
 |RGD   |RGD:   |1311419   |1311419   |RGD:1311419   |   ||
 |ZFIN  |ZFIN:  |ZDB-GENE-990415-279|ZDB-GENE-990415-279|ZFIN:ZDB-GENE-990415-279| ||
 |FlyBase   |FB:   |FBgn0000490   |FBgn0000490   |FB:FBgn0000490   |   ||
@@ -18,3 +18,7 @@
 |Source   |Prefix   |Display ID |Local ID   |Global ID   |URL|Notes   |
 |---|---|---|---|---|---|---|
 |GO   |GO:   |GO:0003674   |GO:0003674   |GO:0003674   ||Conserved formatting.|
+|ZECO   |ZECO:   |ZECO:0000021   |ZECO:0000021   |ZECO:0000021   ||Conserved formatting.|
+|ZFA  |ZFA:   |ZFA:0000021   |ZFA:0000021   |ZFA:0000021   ||Conserved formatting.|
+|CHEBI |CHEBI:   |CHEBI:0000021   |CHEBI:0000021   |CHEBI:0000021   ||Conserved formatting.|
+|NCBITaxon |NCBITaxon:   |NCBITaxon:7955  |NCBITaxon:7955  |NCBITaxon:7955  ||Conserved formatting.|
