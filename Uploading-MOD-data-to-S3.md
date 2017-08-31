@@ -64,6 +64,11 @@ RGD_0.3_basicGeneInformation.10116.json
 
 WB_0.3_disease.daf.txt
 
+WB_1.0_gff3.gff3
+
+RGD_1.0_gff3.9606.gff3
+
+RGD_1.0_gff3.10116.gff3
 
 ## Upload to S3
 
