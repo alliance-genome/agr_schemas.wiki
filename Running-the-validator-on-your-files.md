@@ -10,4 +10,3 @@
 
 % python agr_validate.py -s disease/diseaseMetaDataDefinition.json -d your_disease_file.json
 
-
