@@ -1,6 +1,7 @@
 % git clone https://github.com/alliance-genome/agr_schemas agr_schemas
+% git fetch --all --tags --prune
 
-% git checkout -b release_tag_name (ie: git checkout -b 1.0.0.0) 
+% git checkout tags/1.0.0.0 -b my_1.0.0.0_branch
 
 % cd agr_schemas
 
