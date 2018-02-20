@@ -31,7 +31,7 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 ### Naming of tarball file
 
-\<mod-name\>\_\<AGR-version\>\_\<upload-version\>.tar.gz
+\<mod-name\>\_\<AGR-schema-version\>\_\<upload-version\>.tar.gz
 
 "mod-name" is the name of the mod according to GO's naming convention (i.e. one of WB, FB, MGI, RGD, SGD and ZFIN). 
 
@@ -41,11 +41,11 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 Example:
 
-WB_0.3_1.tar.gz
+WB_1.0.0.0_1.tar.gz
 
 ### Naming of files in tarball
 
-\<mod-name\>\_\<AGR-version\>\_\<data-type\>.\<suffix\>
+\<mod-name\>\_\<AGR-schema-version\>\_\<data-type\>.\<suffix\>
 
 "data-type" is one of the following:
 
@@ -56,19 +56,19 @@ disease.daf - Disease Annotation Format file for human disease associations
 
 Examples:
 
-WB_0.3_basicGeneInformation.json
+WB_1.0.0.0_1_basicGeneInformation.json
 
-RGD_0.3_basicGeneInformation.9606.json
+RGD_1.0.0.0_1_basicGeneInformation.9606.json
 
-RGD_0.3_basicGeneInformation.10116.json
+RGD_1.0.0.0_1_basicGeneInformation.10116.json
 
-WB_0.3_disease.daf.txt
+WB_1.0.0.0_1_disease.daf.txt
 
-WB_1.0_gff3.gff3
+WB_1.0.0.0_1_gff3.gff3
 
-RGD_1.0_gff3.9606.gff3
+RGD_1.0.0.0_1_gff3.9606.gff3
 
-RGD_1.0_gff3.10116.gff3
+RGD_1.0.0.0_1_gff3.10116.gff3
 
 ## Upload to S3
 
@@ -103,5 +103,5 @@ You can either use the AWS CLI or use curl
 
 e.g. command
 ```bash
-curl -O https://s3.amazonaws.com/mod-datadumps/WB_0.3.0_1.tar.gz
+curl -O https://s3.amazonaws.com/mod-datadumps/WB_1.0.0.0_1.tar.gz
 ```
