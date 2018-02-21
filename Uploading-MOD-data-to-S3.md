@@ -53,6 +53,7 @@ disease.daf - Disease Annotation Format file for human disease associations
 "suffix" is user-defined. It will often simply be the file type (e.g. "json"), but can also be used to disambiguate between multiple files of the same data type from the same provider (e.g. by taxon id). 
 
 Examples:
+
 WB_1.0.0.0_allele.json
 
 WB_1.0.0.0_BGI.json
