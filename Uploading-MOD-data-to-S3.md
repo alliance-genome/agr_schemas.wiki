@@ -39,7 +39,7 @@ tar -czvf name-of-archive.tar.gz /path/to/directory-or-file
 
 Example:
 
-WB_1.0.0.0_1.tar.gz
+WB_1.0.0.0.tar.gz
 
 ### Naming of files in tarball
 
@@ -53,20 +53,21 @@ disease.daf - Disease Annotation Format file for human disease associations
 "suffix" is user-defined. It will often simply be the file type (e.g. "json"), but can also be used to disambiguate between multiple files of the same data type from the same provider (e.g. by taxon id). 
 
 Examples:
+WB_1.0.0.0_allele.json
 
-WB_1.0.0.0_1_basicGeneInformation.json
+WB_1.0.0.0_BGI.json
 
-RGD_1.0.0.0_1_basicGeneInformation.9606.json
+RGD_1.0.0.0_BGI.9606.json
 
-RGD_1.0.0.0_1_basicGeneInformation.10116.json
+RGD_1.0.0.0_BGI.10116.json
 
-WB_1.0.0.0_1_disease.daf.txt
+WB_1.0.0.0_disease.daf.txt
 
-WB_1.0.0.0_1_gff3.gff3
+WB_1.0.0.0_gff3.gff3
 
-RGD_1.0.0.0_1_gff3.9606.gff3
+RGD_1.0.0.0_gff3.9606.gff3
 
-RGD_1.0.0.0_1_gff3.10116.gff3
+RGD_1.0.0.0_gff3.10116.gff3
 
 ## Upload to S3
 
