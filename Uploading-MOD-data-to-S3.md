@@ -62,7 +62,11 @@ RGD_1.0.0.0_BGI.9606.json
 
 RGD_1.0.0.0_BGI.10116.json
 
-WB_1.0.0.0_disease.daf.txt
+WB_1.0.0.0_disease.json
+
+WB_1.0.0.0_phenotype.json
+
+WB_1.0.0.0_expression.json
 
 WB_1.0.0.0_gff3.gff3
 
