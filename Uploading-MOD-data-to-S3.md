@@ -56,15 +56,15 @@ Examples:
 
 WB_1.0.0.0_allele.json
 
-WB_1.0.0.0_BGI.json
+WB_1.0.0.0_basicgeneinformation.json
 
-RGD_1.0.0.0_BGI.9606.json
+RGD_1.0.0.0_basicgeneinformation.9606.json
 
-RGD_1.0.0.0_BGI.10116.json
+RGD_1.0.0.0_basicgeneinformation.10116.json
 
-WB_1.0.0.0_disease.json
+WB_1.0.0.0_disease.daf.json
 
-WB_1.0.0.0_phenotype.json
+WB_1.0.0.0_phenotype.daf.json
 
 WB_1.0.0.0_expression.json
 
