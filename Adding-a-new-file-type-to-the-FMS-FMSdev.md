@@ -1,24 +1,23 @@
-### Add the following Headers to each command:
-`` -H "accept: application/json" -H "Content-Type: application/json" -H "Authorization: Bearer ..."
+1. Add the following Headers to each command:
+ -H "accept: application/json" -H "Content-Type: application/json" -H "Authorization: Bearer ..."
 ​
-
-### Create new Release
-``curl -X POST "https://fms.alliancegenome.org/api/releaseversion" -d "{\"releaseVersion\":\"2.4.0\"}"
+2. Create new Release
+curl -X POST "https://fmsdev.alliancegenome.org/api/releaseversion" -d "{\"releaseVersion\":\"2.4.0\"}"
 ​
-### Create new Schema Version
-``curl -X POST "https://fms.alliancegenome.org/api/schemaversion" -d "{\"schema\":\"1.0.1.0\"}"
+3. Create new Schema Version
+curl -X POST "https://fmsdev.alliancegenome.org/api/schemaversion" -d "{\"schema\":\"1.0.1.0\"}"
 ​
-### Add schema to release
-``curl -X GET "https://fms.alliancegenome.org/api/releaseversion/2.4.0/addschema/1.0.1.0" 
+4. Add schema to release
+curl -X GET "https://fmsdev.alliancegenome.org/api/releaseversion/2.4.0/addschema/1.0.1.0" 
 ​
-### Add DataType
-``curl -X POST "https://fms.alliancegenome.org/api/datatype" -d {\"dataSubTypeRequired\":true,\"description\":\"Affected Genomic Model\",\"fileExtension\":\"json\",\"name\":\"AGM\",\"validationRequired\":true}"
+5. Add DataType
+curl -X POST "https://fmsdev.alliancegenome.org/api/datatype" -d {\"dataSubTypeRequired\":true,\"description\":\"Affected Genomic Model\",\"fileExtension\":\"json\",\"name\":\"AGM\",\"validationRequired\":true}"
 ​
-### Add Data SubType
-``curl -X POST "https://fms.alliancegenome.org/api/datasubtype" -d "{\"description\":\"Mouse Genome Database\",\"name\":\"MGI\"}"
+6. Add Data SubType
+curl -X POST "https://fmsdev.alliancegenome.org/api/datasubtype" -d "{\"description\":\"Mouse Genome Database\",\"name\":\"MGI\"}"
 ​
 ### Add Data SubType to DataType
-``curl -X POST "https://fms.alliancegenome.org/api/datatype/AGM/addsubtype" -d "{\"dataSubType\":\"MGI\"}"
+curl -X POST "https://fmsdev.alliancegenome.org/api/datatype/AGM/addsubtype" -d "{\"dataSubType\":\"MGI\"}"
 ​
 ### Add Schema File to dataType
-``curl -X POST "https://fms.alliancegenome.org/api/datatype/AGM/addschemafile" -d "{\"filePath\":\"/path/to/my/file/in/schemas/repo.json\",\"schema\":\"1.0.1.0\"}"
+curl -X POST "https://fmsdev.alliancegenome.org/api/datatype/AGM/addschemafile" -d "{\"filePath\":\"/path/to/my/file/in/schemas/repo.json\",\"schema\":\"1.0.1.0\"}"
