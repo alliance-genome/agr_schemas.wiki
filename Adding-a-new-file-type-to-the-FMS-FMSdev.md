@@ -39,3 +39,9 @@ This doc helps explain the recipe used when adding a new dataType or dataSubType
 
 `curl -X POST "https://fmsdev.alliancegenome.org/api/datatype/AGM/addschemafile" -d "{\"filePath\":\"/path/to/my/file/in/schemas/repo.json\",\"schema\":\"1.0.1.0\"}"`
 
+
+To update a schemaFilePath:
+
+curl -X PUT "https://fmsdev.alliancegenome.org/api/schemafile/" -H "accept: application/json" -d "{\"filePath\":\"/ingest/htp/dataset/datasetMetaDataDefinition.json\", \"id\": 35477}" 
+
+note: the id here is found by querying the dataType endpoint and finding the identifier associated with the dataType's schemaFile.  The 'PUT' means 'update' but the id is needed to update the other variables (in this example, the filePath). 
