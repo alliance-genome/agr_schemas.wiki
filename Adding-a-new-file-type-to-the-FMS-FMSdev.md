@@ -1,5 +1,5 @@
 1. Add the following Headers to each command:
- `-H "accept: application/json" -H "Content-Type: application/json" -H "Authorization: Bearer ..."`
+ ```-H "accept: application/json" -H "Content-Type: application/json" -H "Authorization: Bearer ..."```
 ​
 2. Create new Release
 `curl -X POST "https://fmsdev.alliancegenome.org/api/releaseversion" -d "{\"releaseVersion\":\"2.4.0\"}"`
