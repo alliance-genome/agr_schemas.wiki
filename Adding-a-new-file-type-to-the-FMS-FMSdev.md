@@ -1,3 +1,6 @@
+This doc helps explain the recipe used when adding a new dataType or dataSubType to the FMS.  Of note, the example commands use fmsdev.alliancegenome.org (the development server for the FMS). These commands must be duplicated on the production server before files can be uploaded and validated.  
+
+
 1. Add the following Headers to each command (replacing ... with your authorization token):
 
  `-H "accept: application/json" -H "Content-Type: application/json" -H "Authorization: Bearer ..."`
