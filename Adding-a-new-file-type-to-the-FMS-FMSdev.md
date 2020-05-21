@@ -16,8 +16,8 @@ curl -X POST "https://fmsdev.alliancegenome.org/api/datatype" -d {\"dataSubTypeR
 6. Add Data SubType
 curl -X POST "https://fmsdev.alliancegenome.org/api/datasubtype" -d "{\"description\":\"Mouse Genome Database\",\"name\":\"MGI\"}"
 ​
-### Add Data SubType to DataType
+7. Add Data SubType to DataType
 curl -X POST "https://fmsdev.alliancegenome.org/api/datatype/AGM/addsubtype" -d "{\"dataSubType\":\"MGI\"}"
 ​
-### Add Schema File to dataType
+8. Add Schema File to dataType
 curl -X POST "https://fmsdev.alliancegenome.org/api/datatype/AGM/addschemafile" -d "{\"filePath\":\"/path/to/my/file/in/schemas/repo.json\",\"schema\":\"1.0.1.0\"}"
