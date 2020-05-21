@@ -20,6 +20,7 @@ This doc helps explain the recipe used when adding a new dataType or dataSubType
 
 `curl -X GET "https://fmsdev.alliancegenome.org/api/releaseversion/2.4.0/addschema/1.0.1.0"` 
 ​
+
 5. Add DataType
 
 `curl -X POST "https://fmsdev.alliancegenome.org/api/datatype" -d {\"dataSubTypeRequired\":true,\"description\":\"Affected Genomic Model\",\"fileExtension\":\"json\",\"name\":\"AGM\",\"validationRequired\":true}"`
