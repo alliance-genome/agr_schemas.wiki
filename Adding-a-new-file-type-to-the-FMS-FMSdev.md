@@ -18,7 +18,8 @@ This doc helps explain the recipe used when adding a new dataType or dataSubType
 
 4. Add schema to release
 
-`curl -X GET "https://fmsdev.alliancegenome.org/api/releaseversion/2.4.0/addschema/1.0.1.0"` 
+`curl -X GET "https://fms.alliancegenome.org/api/releaseversion/3.1.1/setschema/1.0.1.2"`
+
 ​
 
 5. Add DataType
