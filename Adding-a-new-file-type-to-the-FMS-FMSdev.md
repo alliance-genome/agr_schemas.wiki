@@ -47,3 +47,12 @@ To update a schemaFilePath:
 `curl -X PUT "https://fmsdev.alliancegenome.org/api/schemafile/" -H "accept: application/json" -d "{\"filePath\":\"/ingest/htp/dataset/datasetMetaDataDefinition.json\", \"id\": 35477}" `
 
 note: the id here is found by querying the dataType endpoint and finding the identifier associated with the dataType's schemaFile.  The 'PUT' means 'update' but the id is needed to update the other variables (in this example, the filePath). 
+
+To invalidate a file:
+
+- first get the file ID that needs to be invalidated.
+https://fms.alliancegenome.org/api/snapshot/release/4.0.0 (change the release variable at the end to match the release you are working on) 
+
+-  look for the 'id' field on the file you want to invalidate.  If you don't see the file you want to invalidate in this list, check here `https://fms.alliancegenome.org/api/datafile/by/FASTA/GRCm38?latest=true` for the file (the url is file type based, so change it accordingly for the file you are interesting in). 
+
+`curl -X PUT "https://fms.alliancegenome.org/api/datafile/73609/validateToggle" -H "accept: application/json"`
